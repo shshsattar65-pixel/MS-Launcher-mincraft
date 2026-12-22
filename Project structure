@@ -1,0 +1,7 @@
+ms-launcher/
+├── electron/          # Main process (install, launch, auth, downloads)
+├── src/               # React UI
+├── build/             # App icons for installer
+├── scripts/           # Electron esbuild script
+├── package.json
+└── README.md
